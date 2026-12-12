@@ -40,7 +40,7 @@ public:
                 "啟動快捷方式 " + TwoDigits(i + 1),
                 "Launch shortcut " + TwoDigits(i + 1));
             Command(id, title)
-                .Icon("rocket")
+                .Icon("default")
                 .Background()
                 .Run([this, i](const Selection&) { Launch(i); });
 
@@ -93,7 +93,7 @@ private:
                                 "例如：D:\\Apps\\Tool.exe 或 https://example.com",
                                 "e.g. D:\\Apps\\Tool.exe or https://example.com"))),
                     Button("launch-button-" + suffix,
-                        Text(Tr("启动", "啟動", "Launch")), SettingsCommandId(i), "rocket")
+                        Text(Tr("启动", "啟動", "Launch")), SettingsCommandId(i), "default")
                 }));
         }
         return ModelTree(Page("quicklaunch-page", std::move(rows)));
