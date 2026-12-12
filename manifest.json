@@ -14,7 +14,7 @@
           "tw": "啟動快捷方式 01",
           "en": "Launch shortcut 01"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -28,7 +28,7 @@
           "tw": "啟動快捷方式 02",
           "en": "Launch shortcut 02"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -42,7 +42,7 @@
           "tw": "啟動快捷方式 03",
           "en": "Launch shortcut 03"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -56,7 +56,7 @@
           "tw": "啟動快捷方式 04",
           "en": "Launch shortcut 04"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -70,7 +70,7 @@
           "tw": "啟動快捷方式 05",
           "en": "Launch shortcut 05"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -84,7 +84,7 @@
           "tw": "啟動快捷方式 06",
           "en": "Launch shortcut 06"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -98,7 +98,7 @@
           "tw": "啟動快捷方式 07",
           "en": "Launch shortcut 07"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -112,7 +112,7 @@
           "tw": "啟動快捷方式 08",
           "en": "Launch shortcut 08"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -126,7 +126,7 @@
           "tw": "啟動快捷方式 09",
           "en": "Launch shortcut 09"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
@@ -140,7 +140,7 @@
           "tw": "啟動快捷方式 10",
           "en": "Launch shortcut 10"
         },
-        "icon": "rocket",
+        "icon": "default",
         "kinds": [
           "background"
         ],
