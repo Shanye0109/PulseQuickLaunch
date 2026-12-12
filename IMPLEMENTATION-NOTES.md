@@ -5,7 +5,7 @@
 - Uses Pulse Native SDK 1.0.62 and the `pulse::sdk::App` lifecycle.
 - Runtime commands are registered with `Command(...).Run(...)`; registration failures now abort activation instead of being silently ignored.
 - Runtime launch commands are hidden from the generic file context menu. The settings page remains the fallback launch surface.
-- The unused `context.read` capability declaration was removed; this revision does not query `pulse.context`.
+- Declares `context.read` because the SDK `App::StartInternal()` unconditionally calls `ContextClient::TryQuery(host_)`, even when the extension does not register folder/selection callbacks. The declaration is required by the strict runtime resource audit.
 - `build.ps1` now validates the manifest, checks every Python CLI exit code, runs the command/resource smoke test, stages the native manifest, packs and verifies the `.pulse-ext` artifact.
 - GitHub Actions delegates the full pipeline to `build.ps1`, avoiding two independently maintained packaging flows.
 

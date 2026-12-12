@@ -3,6 +3,7 @@
   "id": "com.shanye.quicklaunch",
   "name": "QuickLaunch 快捷启动",
   "resources": [
-    "settings.own"
+    "settings.own",
+    "context.read"
   ]
 }
