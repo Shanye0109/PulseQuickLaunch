@@ -1,0 +1,2 @@
+This extension is an independent third-party project and is not affiliated with or endorsed by the Pulse author.
+Pulse Native SDK headers and tools remain subject to their own license and distribution terms.

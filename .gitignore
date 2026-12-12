@@ -1,0 +1,7 @@
+build/
+build-*/
+dist/
+.pulse-dev/
+*.pdb
+*.obj
+*.ilk

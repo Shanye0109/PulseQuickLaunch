@@ -1,0 +1,152 @@
+{
+  "apiVersion": 1,
+  "id": "com.shanye.quicklaunch",
+  "name": "QuickLaunch 快捷启动",
+  "resources": [
+    "settings.own"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "launch-01",
+        "title": {
+          "zh": "启动快捷方式 01",
+          "tw": "啟動快捷方式 01",
+          "en": "Launch shortcut 01"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-02",
+        "title": {
+          "zh": "启动快捷方式 02",
+          "tw": "啟動快捷方式 02",
+          "en": "Launch shortcut 02"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-03",
+        "title": {
+          "zh": "启动快捷方式 03",
+          "tw": "啟動快捷方式 03",
+          "en": "Launch shortcut 03"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-04",
+        "title": {
+          "zh": "启动快捷方式 04",
+          "tw": "啟動快捷方式 04",
+          "en": "Launch shortcut 04"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-05",
+        "title": {
+          "zh": "启动快捷方式 05",
+          "tw": "啟動快捷方式 05",
+          "en": "Launch shortcut 05"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-06",
+        "title": {
+          "zh": "启动快捷方式 06",
+          "tw": "啟動快捷方式 06",
+          "en": "Launch shortcut 06"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-07",
+        "title": {
+          "zh": "启动快捷方式 07",
+          "tw": "啟動快捷方式 07",
+          "en": "Launch shortcut 07"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-08",
+        "title": {
+          "zh": "启动快捷方式 08",
+          "tw": "啟動快捷方式 08",
+          "en": "Launch shortcut 08"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-09",
+        "title": {
+          "zh": "启动快捷方式 09",
+          "tw": "啟動快捷方式 09",
+          "en": "Launch shortcut 09"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      },
+      {
+        "id": "launch-10",
+        "title": {
+          "zh": "启动快捷方式 10",
+          "tw": "啟動快捷方式 10",
+          "en": "Launch shortcut 10"
+        },
+        "icon": "rocket",
+        "kinds": [
+          "background"
+        ],
+        "minSelection": 0,
+        "maxSelection": 4096
+      }
+    ]
+  }
+}
