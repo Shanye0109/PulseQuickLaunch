@@ -39,12 +39,18 @@ public:
                 "启动快捷方式 " + TwoDigits(i + 1),
                 "啟動快捷方式 " + TwoDigits(i + 1),
                 "Launch shortcut " + TwoDigits(i + 1));
-            Command(id, title)
+            // Keep the command registered for SDK interoperability, but hidden from
+            // the generic file context menu. The settings page remains the fallback
+            // entry point until Pulse exposes a public custom-toolbar container.
+            const auto commandStatus = Command(id, title)
                 .Icon("default")
                 .Background()
+                .Hidden()
                 .Run([this, i](const Selection&) { Launch(i); });
+            if (commandStatus != PULSE_OK) return commandStatus;
 
-            OnSettingsCommand(SettingsCommandId(i), [this, i] { Launch(i); });
+            const auto settingsStatus = OnSettingsCommand(SettingsCommandId(i), [this, i] { Launch(i); });
+            if (settingsStatus != PULSE_OK) return settingsStatus;
         }
 
         std::vector<std::pair<std::string, std::string>> keys;
@@ -53,12 +59,13 @@ public:
             keys.emplace_back(NameKey(i), "");
             keys.emplace_back(TargetKey(i), "");
         }
-        return SettingsPage({
+        const auto pageStatus = SettingsPage({
             Name(),
             [this] { return SettingsTree(); },
             std::move(keys),
             {}
         });
+        return pageStatus;
     }
 
 private:
